@@ -1,0 +1,29 @@
+.product-detail {
+  max-width: 600px;
+  margin: 20px auto;
+  background-color: #f0fff0; 
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
+
+.product-detail h1 {
+  text-align: center;
+  color: #87cefa;
+}
+
+.product-detail p {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+.product-detail button {
+  display: block;
+  margin: 15px auto 0;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ffb6c1;
+  color: white;
+  cursor: pointer;
+}
